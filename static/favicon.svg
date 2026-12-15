@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+	<title>Weingarten rights card</title>
+	<clipPath id="card"><rect x="2" y="3" width="28" height="26" rx="5" /></clipPath>
+	<g clip-path="url(#card)">
+		<rect x="2" y="3" width="28" height="26" fill="#fff" />
+		<rect x="2" y="3" width="28" height="11" fill="#dc2626" />
+	</g>
+</svg>
