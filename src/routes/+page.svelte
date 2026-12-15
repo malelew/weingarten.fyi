@@ -1,8 +1,8 @@
 <script lang="ts"></script>
 
 <main
-	class="flex min-h-dvh flex-col items-center
-  justify-center bg-orange-400 px-4 py-8 sm:px-8"
+	class="flex min-h-dvh flex-col items-center justify-start px-4
+  pt-6 pb-8 shadow-orange-900 sm:px-8 md:justify-center"
 >
 	<article
 		class="flex w-full flex-col overflow-hidden rounded-2xl border
