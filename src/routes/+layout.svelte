@@ -7,6 +7,7 @@
 
 <svelte:head>
 	<link rel="icon" href="/favicon.svg" />
+	<meta name="theme-color" content="#ff8904" />
 </svelte:head>
 
 {@render children()}
