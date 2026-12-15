@@ -68,5 +68,5 @@ This site is provided for informational purposes only and is not legal advice.
 
 ## AI disclosure
 
-The code for this site was built with AI coding tools; all written content was written by hand or
-sourced from original material.
+The code for this site was built with the assistance of AI coding tools;
+all written content was written by hand or sourced from original material.
